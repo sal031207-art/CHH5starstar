@@ -3739,6 +3739,11 @@ summary:focus-visible {
 .lessonContents::-webkit-scrollbar{display:none}
 .lessonContents button{flex:0 0 auto;border:1px solid #d9ded3;background:#fbfaf6;border-radius:999px;padding:6px 11px;font-size:11px;color:#476254;white-space:nowrap;transition:background .18s ease,border-color .18s ease,color .18s ease}
 .lessonContents button:hover,.lessonContents button.is-active{background:#1e4a3b;border-color:#1e4a3b;color:#fff}
+/* Keep the two sticky lesson bars aligned with the full reading column. */
+@media screen and (min-width:821px){
+  .tabs{max-width:1120px;padding-inline:clamp(14px,2.3vw,34px);background:#f2efe7}
+  .lessonContents{top:calc(var(--header-h) + 52px);background:#f6f4ed}
+}
 .noteSection{position:relative;max-width:none;margin:22px 0;padding:26px clamp(20px,3vw,34px);background:rgba(251,250,246,.82);border:1px solid #e1e3db;border-radius:7px;box-shadow:0 8px 24px rgba(41,54,43,.035)}
 .noteSection>h2{max-width:none;font-size:22px;line-height:1.45;margin:0 0 20px;padding:0 0 15px;border-bottom:1px solid #dfe3d9;letter-spacing:.01em}
 .noteSection>h2.chapterHeading{display:block;max-width:none}
